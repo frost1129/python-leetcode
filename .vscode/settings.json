@@ -1,0 +1,10 @@
+{
+    "python.defaultInterpreterPath": "${workspaceFolder}/.venv/Scripts/python.exe",
+    "python.testing.pytestEnabled": true,
+    "github.copilot.enable": {
+        "python": false
+    },
+    "[python]": {
+        "editor.inlineSuggest.enabled": false
+    }
+}
