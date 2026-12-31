@@ -8,7 +8,17 @@ Luyện: phép giao &.
 
 class Solution:
     def intersection(self, nums1: list[int], nums2: list[int]) -> list[int]:
-        ...
+        return list(set(nums1) & set(nums2))
+        
+        base = set()
+        for n in nums1:
+            base.add(n)
+
+        res = set()
+        for n in nums2:
+            if n in base: 
+                res.add(n)
+        return list(res)
 
 
 def test_intersection():

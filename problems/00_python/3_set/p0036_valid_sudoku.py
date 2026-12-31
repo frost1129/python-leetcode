@@ -8,7 +8,7 @@ Luyện: set chứa tuple; r // 3 và c // 3 cho biết ô 3x3.
 
 class Solution:
     def isValidSudoku(self, board: list[list[str]]) -> bool:
-        ...
+        row = [set() for _ in range(9)]
 
 
 def test_valid_sudoku():
